@@ -34,8 +34,6 @@
 
 Нашли опечатку или неточность - создайте задачу в разделе [Issues](https://github.com/neoru-droid/the-magus-circle-ru/issues).
 
-Другие переводы автора: [все руководства в Steam](https://steamcommunity.com/id/cd-_-TiXo/myworkshopfiles/?section=guides)
-
 Лицензия: [MIT](LICENSE)
 
 ## Другие бесплатные русификаторы
@@ -48,4 +46,3 @@
 - [Frontier Tale](https://github.com/neoru-droid/frontier-tale-ru) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840837132)
 - [Zombies Aren't Real](https://github.com/neoru-droid/zombies-arent-real-ru) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840725363)
 - [We March as One](https://github.com/neoru-droid/we-march-as-one-ru) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840161059)
-- [Все руководства автора в Steam](https://steamcommunity.com/id/cd-_-TiXo/myworkshopfiles/?section=guides)
