@@ -6,7 +6,7 @@
 
 ## Скачать
 
-**[Скачать русификатор v1.0 на GitHub Releases](https://github.com/neoru-droid/the-magus-circle-ru/releases)** · [Как установить](#установка)
+**[Скачать русификатор v1.1 (0 .exe) на GitHub Releases](https://github.com/neoru-droid/the-magus-circle-ru/releases/latest)** · **VirusTotal:** [0/65](https://www.virustotal.com/gui/file/00639747a2345bd5565dbe7be44e64beb7b7cddc8d5e6f0268bbc4da69ce1a70) · [Как установить](#установка)
 
 ## Что входит в перевод
 
@@ -25,10 +25,9 @@
 
 ## Установка
 
-1. **Windows:** закройте игру, распакуйте `TheMagusCircle-RU-v1.0.zip`, запустите `TheMagusCircle-RU-Setup.exe` и нажмите «Установить русификатор».
-2. **Steam Deck / Linux:** распакуйте архив и запустите `./install-steamdeck.sh --install`.
-3. **macOS:** распакуйте архив и запустите `./install-macos.command --install`.
-4. **Возврат оригинала:** запустите тот же установщик и нажмите «Вернуть оригинал» (или флаг `--uninstall` в скрипте).
+1. **Windows (0 .exe):** закройте игру, распакуйте `TheMagusCircle-RU-v1.1.zip` целиком, запустите `TheMagusCircle-RU-Install.bat` и нажмите «Установить русификатор».
+2. **Steam Deck / Linux:** распакуйте архив целиком и запустите `chmod +x install-steamdeck.sh && ./install-steamdeck.sh --install`.
+3. **Возврат оригинала:** запустите тот же установщик и нажмите «Вернуть оригинал» (или флаг `--uninstall` в скрипте).
 
 ## Обратная связь и другие переводы
 
