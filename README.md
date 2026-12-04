@@ -1,47 +1,31 @@
-# The Magus Circle - Русификатор
+# The Magus Circle - Русификатор v1.2
 
 ![Обложка](docs/screenshots/cover_wide.png)
 
-Полный русский перевод текста, достижений и 5 пиксельных шрифтов для ролевого экшена **The Magus Circle** (проверено на сборке Steam `26344172`, Windows, Steam Deck и macOS).
+Полный русский перевод текста и пиксельных шрифтов для **The Magus Circle** (Steam AppID `2796640`). Универсальный патчеустойчивый установщик работает на актуальных патчах Steam без привязки к контрольной сумме сборки.
 
-## Скачать
+## Что переведено
 
-**[Скачать русификатор v1.1 (0 .exe) на GitHub Releases](https://github.com/neoru-droid/the-magus-circle-ru/releases/latest)** · **VirusTotal:** [0/65](https://www.virustotal.com/gui/file/00639747a2345bd5565dbe7be44e64beb7b7cddc8d5e6f0268bbc4da69ce1a70) · [Как установить](#установка)
+- Все **5 376 строк**: сюжетные диалоги Милк, кота Бланка, Хани и Тринькет, описания заклинаний и рун, карты Таро, алхимия, подсказки и характеристики.
+- Внутриигровой экран достижений (названия и условия получения всех наград прямо в меню башни).
+- Все 5 игровых пиксельных и готических шрифтов дополнены кириллицей (плюс рантайм-фолбэк TMP-шрифтов против квадратов).
 
-## Что входит в перевод
-
-- Все **5 376 строк** игры: сюжетные диалоги Милк, кота Бланка, Хани и Тринькет, описания заклинаний и рун, карты Таро, алхимия, подсказки и характеристики.
-- Внутриигровой экран достижений (названия и условия получения всех наград в меню башни).
-- Все 5 игровых пиксельных и готических шрифтов дополнены кириллицей с сохранением высоты строки и свечения.
-
-Перевод сделан нейросетью и проверен в игре.
+Перевод сделан с помощью нейросети и проверен в игре.
 
 ## Скриншоты из игры
 
 ![Главное меню](docs/screenshots/ru_menu.png)
-![Диалоги в башне](docs/screenshots/ru_dialogue.png)
+![Диалоги и башня](docs/screenshots/ru_dialogue.png)
 ![Экран достижений](docs/screenshots/ru_achievements.png)
 ![Бой и карты улучшений](docs/screenshots/ru_combat.png)
 
-## Установка
+## Скачать и установить
 
-1. **Windows (0 .exe):** закройте игру, распакуйте `TheMagusCircle-RU-v1.1.zip` целиком, запустите `TheMagusCircle-RU-Install.bat` и нажмите «Установить русификатор».
-2. **Steam Deck / Linux:** распакуйте архив целиком и запустите `chmod +x install-steamdeck.sh && ./install-steamdeck.sh --install`.
-3. **Возврат оригинала:** запустите тот же установщик и нажмите «Вернуть оригинал» (или флаг `--uninstall` в скрипте).
+**[Скачать русификатор v1.2 (ZIP)](https://github.com/neoru-droid/the-magus-circle-ru/releases/latest/download/TheMagusCircle-RU-v1.2.zip)** · [Все версии](https://github.com/neoru-droid/the-magus-circle-ru/releases)
 
-## Обратная связь и другие переводы
+1. Закройте игру и распакуйте архив целиком вместе с папкой `payload` в любую папку.
+2. **Windows:** запустите `TheMagusCircle-RU-Install.bat` и нажмите «Установить русификатор».
+3. **Steam Deck / Linux:** запустите `./install-steamdeck.sh --install`.
+4. **macOS:** откройте `install-macos.command`.
 
-Нашли опечатку или неточность - создайте задачу в разделе [Issues](https://github.com/neoru-droid/the-magus-circle-ru/issues).
-
-Лицензия: [MIT](LICENSE)
-
-## Другие бесплатные русификаторы
-
-- [Am I Nima](https://github.com/neoru-droid/am-i-nima-ru) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3847378430)
-- [HARMA](https://github.com/neoru-droid/harma-ru) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3846639642)
-- [Rekindled: Cozy Tavern Life](https://github.com/neoru-droid/rekindled-ru)
-- [Playrooms](https://github.com/neoru-droid/playrooms-ru) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3844623165)
-- [Deleted Wiki: Clean Up the Lost Files](https://github.com/neoru-droid/deleted-wiki-ru) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3842897222)
-- [Frontier Tale](https://github.com/neoru-droid/frontier-tale-ru) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840837132)
-- [Zombies Aren't Real](https://github.com/neoru-droid/zombies-arent-real-ru) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840725363)
-- [We March as One](https://github.com/neoru-droid/we-march-as-one-ru) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840161059)
+Перед заменой ресурсов установщик сохраняет резервную копию в `ru_backup_orig`, поэтому кнопку «Вернуть оригинал» можно нажать в любой момент. Если выйдет новый патч игры и появятся непереведённые строки, напишите в [Issues](https://github.com/neoru-droid/the-magus-circle-ru/issues).
